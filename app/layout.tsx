@@ -4,6 +4,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { SHOW_REALTOR, SHOW_INVESTMENT } from './lib/productFlags';
 import { LeadDrawerProvider } from './components/marketing/LeadDrawer';
+import { EnvironmentBadge } from './components/EnvironmentBadge';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://lodgely.ng'),
@@ -117,6 +118,7 @@ export default function RootLayout({
         />
       </head>
       <body suppressHydrationWarning>
+        <EnvironmentBadge />
         <LeadDrawerProvider>{children}</LeadDrawerProvider>
       </body>
     </html>
