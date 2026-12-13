@@ -1,9 +1,12 @@
 import React from 'react';
 import { Workflow, Users2, GraduationCap, TrendingUp } from 'lucide-react';
 import { ServicePageTemplate } from '../../components/marketing/ServicePageTemplate';
+import { OG_BASE } from '../../lib/site';
 
 export const metadata = {
   title: 'Change Management',
+  alternates: { canonical: '/services/change-management' },
+  openGraph: { ...OG_BASE, url: '/services/change-management' },
   description:
     'Moving your team off spreadsheets and manual processes onto Lodgely — stakeholder alignment, phased rollout planning, and hands-on adoption support.',
 };

@@ -1,8 +1,11 @@
 import React from 'react';
 import { LegalLayout } from '../components/marketing/LegalLayout';
+import { OG_BASE } from '../lib/site';
 
 export const metadata = {
   title: 'Privacy Policy',
+  alternates: { canonical: '/privacy' },
+  openGraph: { ...OG_BASE, url: '/privacy' },
   description:
     'How Lodgely collects, uses, shares, and protects personal data across the Lodgely Developer, Facility, Realtor, Investment, Resident, and Owner apps.',
 };

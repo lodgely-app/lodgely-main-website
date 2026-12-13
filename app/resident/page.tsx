@@ -1,8 +1,11 @@
 import React from 'react';
 import { ResidentLandingClient } from './ResidentLandingClient';
+import { OG_BASE } from '../lib/site';
 
 export const metadata = {
-  title: 'Lodgely Resident App — Service Charge, Repairs, Notices & Gate Passes',
+  title: { absolute: 'Lodgely Resident App — Service Charge, Repairs, Notices & Gate Passes' },
+  alternates: { canonical: '/resident' },
+  openGraph: { ...OG_BASE, url: '/resident' },
   description:
     'The Lodgely Resident app for estates on Lodgely Facility: pay your service charge and levies, keep your receipts, report repairs, read estate notices and create visitor gate passes, all from your phone.',
 };

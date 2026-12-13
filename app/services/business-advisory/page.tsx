@@ -1,9 +1,12 @@
 import React from 'react';
 import { Compass, TrendingUp, Users2, BarChart3 } from 'lucide-react';
 import { ServicePageTemplate } from '../../components/marketing/ServicePageTemplate';
+import { OG_BASE } from '../../lib/site';
 
 export const metadata = {
   title: 'Business Advisory',
+  alternates: { canonical: '/services/business-advisory' },
+  openGraph: { ...OG_BASE, url: '/services/business-advisory' },
   description:
     "Strategic advisory for real estate developers, facility operators, and agencies — from Lodgely's own team, built on what actually works running a property business on the platform.",
 };

@@ -2,20 +2,21 @@ import React from 'react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Lodgely - Premium Facility Management Software',
+  title: { absolute: 'Lodgely - Premium Facility Management Software' },
+  alternates: { canonical: '/facility' },
   description:
     'Lodgely is the ultimate facility management solution. Manage facilities, track service charges, handle maintenance, and securely onboard tenants with our unified platform.',
   openGraph: {
     type: 'website',
-    url: 'https://lodgely.ng/facility',
+    url: '/facility',
     title: 'Lodgely - Premium Facility Management Software',
     description:
       'Lodgely is the ultimate facility management solution. Manage facilities, track service charges, handle maintenance, and securely onboard tenants with our unified platform.',
     images: [
       {
-        url: 'https://lodgely.ng/lodgely_logo.png',
-        width: 1200,
-        height: 630,
+        url: '/lodgely_logo.png',
+        width: 869,
+        height: 856,
         alt: 'Lodgely Facility Management',
       },
     ],
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     title: 'Lodgely - Premium Facility Management Software',
     description:
       'Lodgely is the ultimate facility management solution. Manage facilities, track service charges, handle maintenance, and securely onboard tenants with our unified platform.',
-    images: ['https://lodgely.ng/lodgely_logo.png'],
+    images: ['/lodgely_logo.png'],
   },
 };
 

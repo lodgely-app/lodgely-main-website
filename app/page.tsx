@@ -1,6 +1,5 @@
-'use client';
-
 import React from 'react';
+import type { Metadata } from 'next';
 import Navbar from './components/landingPage/Navbar';
 import Section1Hero from './components/landingPage/Section1Hero';
 import Section3 from './components/landingPage/Section3';
@@ -9,6 +8,12 @@ import Section2 from './components/landingPage/Section2';
 import Section7 from './components/landingPage/Section7';
 import FooterCmp from './components/landingPage/FooterCmp';
 import ScrollToTopButton from './components/landingPage/ScrollToTopButton';
+import { OG_BASE } from './lib/site';
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+  openGraph: { ...OG_BASE, url: '/' },
+};
 
 export default function LandingPage() {
   return (
