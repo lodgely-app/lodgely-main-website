@@ -4,9 +4,11 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { SHOW_REALTOR, SHOW_INVESTMENT } from './lib/productFlags';
 import { LeadDrawerProvider } from './components/marketing/LeadDrawer';
+import { EnvironmentBadge } from './components/EnvironmentBadge';
+import { SITE_URL, OG_IMAGE, GOOGLE_SITE_VERIFICATION, ALLOW_INDEXING } from './lib/site';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://lodgely.ng'),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: 'Lodgely - Smarter Real Estate',
     template: '%s | Lodgely',
@@ -25,15 +27,15 @@ export const metadata: Metadata = {
     ...(SHOW_REALTOR ? ['realtor CRM'] : []),
     ...(SHOW_INVESTMENT ? ['real estate investment platform'] : []),
   ],
-  authors: [{ name: 'Lodgely Inc.', url: 'https://lodgely.ng' }],
+  authors: [{ name: 'Lodgely Inc.', url: SITE_URL }],
   creator: 'Lodgely',
   publisher: 'Lodgely',
   robots: {
-    index: true,
-    follow: true,
+    index: ALLOW_INDEXING,
+    follow: ALLOW_INDEXING,
     googleBot: {
-      index: true,
-      follow: true,
+      index: ALLOW_INDEXING,
+      follow: ALLOW_INDEXING,
       'max-video-preview': -1,
       'max-image-preview': 'large',
       'max-snippet': -1,
@@ -44,25 +46,19 @@ export const metadata: Metadata = {
     shortcut: '/lodgely_logo.png',
     apple: '/lodgely_logo.png',
   },
-  alternates: {
-    canonical: 'https://lodgely.ng',
-  },
-  verification: {
-    google: 'w59Mv2e6oYZ0NRpxolnft6RW8araNtGC93ppsPJZm4M',
-  },
+  ...(GOOGLE_SITE_VERIFICATION ? { verification: { google: GOOGLE_SITE_VERIFICATION } } : {}),
   openGraph: {
     type: 'website',
     locale: 'en_NG',
-    url: 'https://lodgely.ng',
     siteName: 'Lodgely',
     title: 'Lodgely - Premium Facility Management Software',
     description:
       'Lodgely is the ultimate facility management solution. Manage facilities, track service charges, handle maintenance, and securely onboard tenants with our unified platform.',
     images: [
       {
-        url: 'https://lodgely.ng/lodgely_logo.png',
-        width: 1200,
-        height: 630,
+        url: OG_IMAGE,
+        width: 869,
+        height: 856,
         alt: 'Lodgely Real Estate & Facility Management Platform',
       },
     ],
@@ -72,7 +68,7 @@ export const metadata: Metadata = {
     title: 'Lodgely - Premium Facility Management Software',
     description:
       'Lodgely is the ultimate facility management solution. Manage facilities, track service charges, handle maintenance, and securely onboard tenants with our unified platform.',
-    images: ['https://lodgely.ng/lodgely_logo.png'],
+    images: [OG_IMAGE],
   },
 };
 
@@ -82,11 +78,6 @@ const jsonLd = {
   name: 'Lodgely',
   operatingSystem: 'Web, iOS, Android',
   applicationCategory: 'BusinessApplication',
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.9',
-    ratingCount: '150',
-  },
   offers: {
     '@type': 'Offer',
     price: '0',
@@ -94,11 +85,11 @@ const jsonLd = {
   },
   description:
     'Facility management software designed to simplify rent collection, service charge, maintenance tracking, and tenant onboarding.',
-  url: 'https://lodgely.ng',
+  url: SITE_URL,
   publisher: {
     '@type': 'Organization',
     name: 'Lodgely',
-    logo: 'https://lodgely.ng/lodgely_logo.png',
+    logo: OG_IMAGE,
   },
 };
 
@@ -110,13 +101,13 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <meta name="google-site-verification" content="w59Mv2e6oYZ0NRpxolnft6RW8araNtGC93ppsPJZm4M" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
       <body suppressHydrationWarning>
+        <EnvironmentBadge />
         <LeadDrawerProvider>{children}</LeadDrawerProvider>
       </body>
     </html>

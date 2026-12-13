@@ -3,9 +3,12 @@ import { notFound } from 'next/navigation';
 import { Wallet, Building2, FileText, Wrench } from 'lucide-react';
 import { AppStoreTemplate } from '../components/marketing/AppStoreTemplate';
 import { SHOW_OWNER } from '../lib/productFlags';
+import { OG_BASE } from '../lib/site';
 
 export const metadata = {
-  title: 'Lodgely Owner App — Rent Collection, Wallet & Lease Management',
+  title: { absolute: 'Lodgely Owner App — Rent Collection, Wallet & Lease Management' },
+  alternates: { canonical: '/owner' },
+  openGraph: { ...OG_BASE, url: '/owner' },
   description:
     'The Lodgely Owner app: track rent collection across every unit, see your wallet balance at a glance, manage leases and tenants, and stay on top of maintenance — all from your phone.',
 };

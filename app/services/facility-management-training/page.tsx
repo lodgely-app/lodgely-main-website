@@ -1,9 +1,12 @@
 import React from 'react';
 import { GraduationCap, Wrench, BookOpenCheck, Award } from 'lucide-react';
 import { ServicePageTemplate } from '../../components/marketing/ServicePageTemplate';
+import { OG_BASE } from '../../lib/site';
 
 export const metadata = {
   title: 'Facility Management Training',
+  alternates: { canonical: '/services/facility-management-training' },
+  openGraph: { ...OG_BASE, url: '/services/facility-management-training' },
   description:
     'Training for facility managers and building staff — platform usage, maintenance operations, service-charge administration, and tenant relations.',
 };

@@ -1,8 +1,11 @@
 import React from 'react';
 import { LegalLayout } from '../components/marketing/LegalLayout';
+import { OG_BASE } from '../lib/site';
 
 export const metadata = {
   title: 'Terms of Service',
+  alternates: { canonical: '/terms' },
+  openGraph: { ...OG_BASE, url: '/terms' },
   description:
     'The terms that govern your use of the Lodgely Developer, Facility, Realtor, Investment, Resident, and Owner apps, and the Lodgely website.',
 };

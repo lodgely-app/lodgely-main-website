@@ -1,9 +1,12 @@
 import React from 'react';
 import { ClipboardList, CalendarCheck, Users2, CheckCircle2 } from 'lucide-react';
 import { ServicePageTemplate } from '../../components/marketing/ServicePageTemplate';
+import { OG_BASE } from '../../lib/site';
 
 export const metadata = {
   title: 'Project Management',
+  alternates: { canonical: '/services/project-management' },
+  openGraph: { ...OG_BASE, url: '/services/project-management' },
   description:
     'Hands-on project management for construction and development projects, run directly inside Lodgely Developer — milestones, requisitions, procurement, and vendor coordination.',
 };
