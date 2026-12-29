@@ -64,8 +64,8 @@ const ALL_HERO_SLIDES: HeroSlide[] = [
     description:
       'Track full-building performance, algorithmic rental distributions, syndication deal pipelines, and verifiable net yields for property investors.',
     image: '/hero/slide-3.jpg',
-    primaryCta: 'Explore Investment Hub',
-    primaryHref: '/investment',
+    primaryCta: 'Explore the Marketplace',
+    primaryHref: '/marketplace',
     productId: 'investment',
   },
   {
@@ -136,10 +136,10 @@ const LODGELY_APPS: LodgelyAppCard[] = [
     },
     {
         id: 'investment',
-        name: 'Investment',
+        name: 'Marketplace',
         subtitle: 'Portfolio yield & syndicates',
         logo: '/logos/lodgely_invest.png',
-        href: '/investment',
+        href: '/marketplace',
         accentColor: '#6366F1',
         lightBg: 'rgba(99, 102, 241, 0.08)',
         icon: TrendingUp,

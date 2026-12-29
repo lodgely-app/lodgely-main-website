@@ -92,11 +92,11 @@ export const RealtorCard = () => (
 export const InvestmentCard = () => (
   <CardCmp
     bg="linear-gradient(139deg, #312e81 2.33%, #6366f1 96.28%)"
-    heading="Investment"
+    heading="Marketplace"
     description="Track portfolio returns, monitor cash flows, and evaluate new deals from a live feed of listings and agency channels."
-    btnlabel="Explore Investment"
-    btnHref="/investment"
-    icon={<img src="/logos/lodgely_invest.png" alt="Investment logo" style={{ width: 36, height: 36, borderRadius: 8, objectFit: 'contain' }} />}
+    btnlabel="Explore Marketplace"
+    btnHref="/marketplace"
+    icon={<img src="/logos/lodgely_invest.png" alt="Lodgely Marketplace logo" style={{ width: 36, height: 36, borderRadius: 8, objectFit: 'contain' }} />}
     art={
       <ActivityMock
         items={[

@@ -28,7 +28,7 @@ export default function LandingPage() {
 
       {/* Main Content Sections */}
       <div style={{ width: '100%', margin: '0 auto' }}>
-        {/* Section 3: Operations Suite (Developer, Facility, Realtor, Investment) */}
+        {/* Section 3: Operations Suite (Developer, Facility, Realtor, Marketplace) */}
         <section id="operations-suite">
           <Section3 />
         </section>

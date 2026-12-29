@@ -18,7 +18,7 @@ export const PRODUCT_META: Record<ProductId, { name: string; role: string; visib
   developer: { name: 'Developer', role: 'developers', visible: true },
   facility: { name: 'Facility', role: 'facility managers', visible: true },
   realtor: { name: 'Realtor', role: 'realtors', visible: SHOW_REALTOR },
-  investment: { name: 'Investment', role: 'investors', visible: SHOW_INVESTMENT },
+  investment: { name: 'Marketplace', role: 'investors', visible: SHOW_INVESTMENT },
   resident: { name: 'Resident', role: 'residents', visible: true },
   owner: { name: 'Owner', role: 'owners', visible: SHOW_OWNER },
 };

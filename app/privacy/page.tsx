@@ -7,7 +7,7 @@ export const metadata = {
   alternates: { canonical: '/privacy' },
   openGraph: { ...OG_BASE, url: '/privacy' },
   description:
-    'How Lodgely collects, uses, shares, and protects personal data across the Lodgely Developer, Facility, Realtor, Investment, Resident, and Owner apps.',
+    'How Lodgely collects, uses, shares, and protects personal data across the Lodgely Developer, Facility, Realtor, Marketplace, Resident, Owner, Artisan, and Vendor apps.',
 };
 
 const SECTIONS: { id: string; title: string }[] = [
@@ -35,15 +35,16 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalLayout
       title="Privacy Policy"
-      lastUpdated="October 26, 2026"
+      lastUpdated="December 26, 2026"
       intro={
         <>
           <p>
             Lodgely Inc. (&ldquo;<strong>Lodgely</strong>&rdquo;, &ldquo;<strong>we</strong>&rdquo;, &ldquo;
             <strong>us</strong>&rdquo;, or &ldquo;<strong>our</strong>&rdquo;) builds and operates a family of
             real-estate and property-management products — <strong>Lodgely Developer</strong>,{' '}
-            <strong>Lodgely Facility</strong>, <strong>Lodgely Realtor</strong>, <strong>Lodgely Investment</strong>,{' '}
-            <strong>Lodgely Resident</strong>, and <strong>Lodgely Owner</strong> — together with the shared Lodgely
+            <strong>Lodgely Facility</strong>, <strong>Lodgely Realtor</strong>, <strong>Lodgely Marketplace</strong>,{' '}
+            <strong>Lodgely Resident</strong>, <strong>Lodgely Owner</strong>, <strong>Lodgely Artisan</strong>, and{' '}
+            <strong>Lodgely Vendor</strong> — together with the shared Lodgely
             account system, our website at lodgely.ng, and our iOS and Android mobile apps (collectively, the
             &ldquo;<strong>Services</strong>&rdquo;).
           </p>
@@ -91,8 +92,8 @@ export default function PrivacyPolicyPage() {
             <strong>Lodgely Realtor</strong> — web app for property listings, leads, and transaction/deal tracking.
           </li>
           <li>
-            <strong>Lodgely Investment</strong> — web app and public feed for real-estate investment opportunities,
-            portfolio tracking, and yield reporting.
+            <strong>Lodgely Marketplace</strong> — web app and public feed for real-estate investment opportunities,
+            portfolio tracking, and yield reporting, and a marketplace for ordering building materials from vendors.
           </li>
           <li>
             <strong>Lodgely Resident</strong> — mobile app for tenants: rent and service-charge payments,
@@ -101,6 +102,14 @@ export default function PrivacyPolicyPage() {
           <li>
             <strong>Lodgely Owner</strong> — mobile app for landlords/property owners: rent-collection and payout
             tracking, occupancy and lease oversight, and maintenance visibility.
+          </li>
+          <li>
+            <strong>Lodgely Artisan</strong> — mobile app for artisans and tradespeople: public work profile, jobs
+            and quotes, progress updates, job messages, materials purchases and handovers, invoices, and earnings.
+          </li>
+          <li>
+            <strong>Lodgely Vendor</strong> — mobile app for building-materials vendors: store and product listings,
+            orders, deliveries, and payouts.
           </li>
           <li>
             The shared <strong>Lodgely account</strong> (sign-in, registration, profile, and session management used
@@ -135,6 +144,20 @@ export default function PrivacyPolicyPage() {
             or credit card number, CVV, or online-banking credentials — card and bank-transfer payments are handled
             directly by our licensed payment processor, <strong>Paystack</strong>, and we only receive a payment
             reference and status back from them (see Section 6).
+          </li>
+          <li>
+            <strong>Artisan &amp; vendor data:</strong> if you use Lodgely Artisan, your trades and skills, years of
+            experience, bio, the state and areas you work in, availability, portfolio photos, quotes, job progress
+            updates and photos, invoices and receipts, and the materials you order or confirm receiving. If you use
+            Lodgely Vendor, your business name and logo, store address, opening hours, delivery areas and fees,
+            products (photos, prices, and stock), and the orders you accept, adjust, decline, and deliver. For
+            either app, the bank account you add for payouts and, if you choose to verify your identity, your Bank
+            Verification Number (BVN) or National Identification Number (NIN).
+          </li>
+          <li>
+            <strong>Orders &amp; deliveries:</strong> when you buy materials, the items, quantities, delivery
+            address or pickup choice, the contact name and phone number for delivery, what you confirm receiving
+            (including any photos and notes about a problem), and any rating or review you leave.
           </li>
           <li>
             <strong>Documents &amp; media you upload:</strong> receipts, invoices, inspection reports, lease
@@ -180,7 +203,9 @@ export default function PrivacyPolicyPage() {
           </li>
           <li>
             <strong>Payment processors:</strong> confirmation of payment success/failure, payment method type (for
-            example, card or bank transfer), and a transaction reference from Paystack.
+            example, card or bank transfer), and a transaction reference from Paystack. When you add a bank account
+            for payouts or verify your identity, Paystack also tells us whether the account name or identity details
+            match the name on your Lodgely account.
           </li>
           <li>
             <strong>Other users and organizations:</strong> if someone adds you as a tenant, invites you to an
@@ -248,6 +273,21 @@ export default function PrivacyPolicyPage() {
             data your role permits — for example, a Facility administrator can see a tenant&apos;s payment history
             for their own building; a Developer team member can see project and requisition records they have been
             granted access to. See Section 7.
+          </li>
+          <li>
+            <strong>Artisan profiles and vendor stores:</strong> an artisan&apos;s public profile (name, photo,
+            trades, work areas, portfolio, rating, reviews, and whether they have completed our identity check) is
+            visible to other Lodgely users, and a vendor&apos;s store and products are visible to anyone browsing
+            Lodgely Marketplace. Reviews show the reviewer&apos;s first name, or their organization&apos;s name.
+            We never show a BVN, NIN, or full bank details on a profile or store.
+          </li>
+          <li>
+            <strong>Between the people in a job or order:</strong> when an organization gives an artisan a job, they
+            share the job and project details, messages, progress updates, invoices, and receipts with each other,
+            and an artisan with an active job on a Lodgely Developer project can read and post in that
+            project&apos;s channel. When you place an order, the vendor receives the order and your delivery
+            contact details. Where a payment is made by bank transfer outside Lodgely, the payer is shown the
+            vendor&apos;s or artisan&apos;s payout account name, bank, and account number so they can pay.
           </li>
           <li>
             <strong>Service providers:</strong> vendors who process data on our behalf under contract, including our

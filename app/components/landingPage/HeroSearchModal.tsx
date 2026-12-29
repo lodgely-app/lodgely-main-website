@@ -64,10 +64,10 @@ const APPS_DIRECTORY = [
   },
   {
     id: 'investment',
-    title: 'Lodgely Investment',
+    title: 'Lodgely Marketplace',
     category: 'Capital Portal',
     description: 'Track portfolio yields, evaluate institutional real estate deals, and monitor automated dividend distributions.',
-    href: '/investment',
+    href: '/marketplace',
     icon: TrendingUp,
     color: '#6366F1',
     keywords: ['investment', 'deals', 'yield', 'roi', 'portfolio', 'dividends', 'syndication', 'fund'],

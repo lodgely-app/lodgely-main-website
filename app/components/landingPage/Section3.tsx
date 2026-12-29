@@ -16,7 +16,7 @@ const slots: { title: string; card: React.ReactNode }[] = [
   { title: 'Developer', card: <DeveloperCard /> },
   { title: 'Facility', card: <FacilityCard /> },
   ...(SHOW_REALTOR ? [{ title: 'Realtor', card: <RealtorCard /> }] : []),
-  ...(SHOW_INVESTMENT ? [{ title: 'Investment', card: <InvestmentCard /> }] : []),
+  ...(SHOW_INVESTMENT ? [{ title: 'Marketplace', card: <InvestmentCard /> }] : []),
 ];
 
 const tabOptions = slots.map((s, i) => ({ id: String(i + 1), title: s.title }));

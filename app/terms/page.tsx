@@ -7,7 +7,7 @@ export const metadata = {
   alternates: { canonical: '/terms' },
   openGraph: { ...OG_BASE, url: '/terms' },
   description:
-    'The terms that govern your use of the Lodgely Developer, Facility, Realtor, Investment, Resident, and Owner apps, and the Lodgely website.',
+    'The terms that govern your use of the Lodgely Developer, Facility, Realtor, Marketplace, Resident, Owner, Artisan, and Vendor apps, and the Lodgely website.',
 };
 
 const SECTIONS: { id: string; title: string }[] = [
@@ -35,14 +35,15 @@ export default function TermsOfServicePage() {
   return (
     <LegalLayout
       title="Terms of Service"
-      lastUpdated="October 26, 2026"
+      lastUpdated="December 26, 2026"
       intro={
         <p>
           These Terms of Service (&ldquo;<strong>Terms</strong>&rdquo;) are a legal agreement between you and Lodgely
           Inc. (&ldquo;<strong>Lodgely</strong>&rdquo;, &ldquo;<strong>we</strong>&rdquo;, &ldquo;<strong>us</strong>
           &rdquo;) governing your access to and use of <strong>Lodgely Developer</strong>,{' '}
-          <strong>Lodgely Facility</strong>, <strong>Lodgely Realtor</strong>, <strong>Lodgely Investment</strong>,{' '}
-          <strong>Lodgely Resident</strong>, and <strong>Lodgely Owner</strong>, our website at lodgely.ng, and our
+          <strong>Lodgely Facility</strong>, <strong>Lodgely Realtor</strong>, <strong>Lodgely Marketplace</strong>,{' '}
+          <strong>Lodgely Resident</strong>, <strong>Lodgely Owner</strong>, <strong>Lodgely Artisan</strong>, and{' '}
+          <strong>Lodgely Vendor</strong>, our website at lodgely.ng, and our
           iOS and Android mobile apps (together, the &ldquo;<strong>Services</strong>&rdquo;). By creating an
           account, downloading an app, or otherwise using the Services, you agree to be bound by these Terms. If you
           are using the Services on behalf of an organization, you represent that you have the authority to bind
@@ -67,10 +68,21 @@ export default function TermsOfServicePage() {
           <li><strong>Lodgely Developer</strong> — project, milestone, requisition, procurement, inventory, and finance management for real-estate developers.</li>
           <li><strong>Lodgely Facility</strong> — building, tenancy, maintenance, service-charge, and payment management for facility operators.</li>
           <li><strong>Lodgely Realtor</strong> — listings, lead, and deal/transaction management for real-estate brokers and agents.</li>
-          <li><strong>Lodgely Investment</strong> — a feed of real-estate investment opportunities and portfolio/yield tracking for investors.</li>
+          <li><strong>Lodgely Marketplace</strong> — a feed of real-estate investment opportunities and portfolio/yield tracking for investors, and a marketplace where individuals and organizations order building materials from vendors on Lodgely Vendor.</li>
           <li><strong>Lodgely Resident</strong> — a mobile app for tenants to pay rent, raise maintenance tickets, view notices, and generate digital access codes.</li>
           <li><strong>Lodgely Owner</strong> — a mobile app for landlords/property owners to track rent collection, payouts, occupancy, and maintenance.</li>
+          <li><strong>Lodgely Artisan</strong> — a mobile app for artisans and tradespeople to keep a public work profile, take jobs from organizations (directly or by quoting on posted jobs), post progress updates, buy materials, confirm materials handed to them, and send invoices.</li>
+          <li><strong>Lodgely Vendor</strong> — a mobile app for building-materials vendors to run a store, list products, and receive, fulfil, and get paid for orders placed through Lodgely Marketplace and Lodgely Artisan.</li>
         </ul>
+        <p>
+          <strong>Artisans and vendors.</strong> Artisans and vendors using Lodgely Artisan or Lodgely Vendor are
+          independent businesses or individuals, not employees, agents, or contractors of Lodgely. Any job, quote,
+          order, or sale is an agreement between the artisan or vendor and the person or organization they work for
+          or sell to; Lodgely provides the tools to arrange, record, and (where offered) pay for it, but is not a
+          party to that agreement. Artisans and vendors are responsible for the quality, safety, and legality of
+          their work and goods, for holding any licences their work requires, and for the accuracy of their
+          profiles, listings, prices, and stock. Ratings and reviews reflect the views of the people who leave them.
+        </p>
         <p>
           Not every product is available in every market, on every platform (web, iOS, Android), or to every account
           at all times — we may add, change, or discontinue features or entire products, with notice where
@@ -158,7 +170,7 @@ export default function TermsOfServicePage() {
             processed by our licensed third-party payment processor, Paystack. By making a payment through the
             Services, you also agree to Paystack&apos;s applicable terms. Lodgely is not a bank or licensed payment
             institution and does not itself hold your funds outside of what is reflected in your in-app wallet
-            balance, where applicable.
+            balance, where applicable, and the held payments described below.
           </li>
           <li>
             <strong>Platform fees.</strong> Certain transactions processed through the Services may be subject to a
@@ -166,9 +178,24 @@ export default function TermsOfServicePage() {
             transaction is completed, or as published in your organization&apos;s plan/pricing terms.
           </li>
           <li>
+            <strong>Marketplace orders and artisan invoices.</strong> When you pay for a materials order, or an
+            organization pays an artisan&apos;s invoice, through Paystack in the Services, the payment is collected
+            into Lodgely&apos;s Paystack balance and held until it is released to the vendor or artisan. An order
+            payment is released when the buyer confirms the order arrived, or a set number of days after it is
+            marked delivered if no problem has been reported; an invoice payment is released once it is received.
+            Released payments are checked and approved by Lodgely before being sent to the vendor&apos;s or
+            artisan&apos;s bank account. If a vendor declines an order that has already been paid, or a payment is
+            refunded after a reported problem, the money is returned to the payer through Paystack. Payments made
+            directly to a vendor or artisan outside the Services (for example, by bank transfer) are between you
+            and them, and Lodgely only records what you tell us.
+          </li>
+          <li>
             <strong>Payouts.</strong> Property owners and organizations receiving payouts through Lodgely Owner or
-            Lodgely Facility are responsible for providing accurate bank/settlement details; we are not liable for a
-            misdirected payout caused by inaccurate details you provided.
+            Lodgely Facility, and artisans and vendors receiving payouts through Lodgely Artisan or Lodgely Vendor,
+            are responsible for providing accurate bank/settlement details; we are not liable for a misdirected
+            payout caused by inaccurate details you provided. Artisans and vendors must verify their identity and
+            add a bank account whose name we can confirm with the bank before a payout can be sent; until then, the
+            payout is held. Any Lodgely fee on a payout is shown in the app and deducted from the amount paid out.
           </li>
           <li>
             <strong>Refunds &amp; disputes.</strong> Refunds for a specific transaction (for example, an
@@ -227,9 +254,11 @@ export default function TermsOfServicePage() {
           kind, whether express or implied, including (to the maximum extent permitted by law) implied warranties of
           merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that the
           Services will be uninterrupted, error-free, or completely secure, or that any listing, valuation, yield
-          projection, or investment figure shown in Lodgely Realtor or Lodgely Investment will be accurate,
+          projection, or investment figure shown in Lodgely Realtor or Lodgely Marketplace will be accurate,
           achievable, or suitable for your circumstances — property and investment decisions should be made with
-          your own independent due diligence and, where appropriate, professional advice.
+          your own independent due diligence and, where appropriate, professional advice. Lodgely does not
+          guarantee the work of any artisan or the goods of any vendor, and a &ldquo;verified&rdquo; badge means only
+          that the person completed our identity check, not that Lodgely endorses their work.
         </p>
       </section>
 

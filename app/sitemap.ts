@@ -15,7 +15,7 @@ const ENTRIES: Entry[] = [
   { path: '/resident', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/owner', changeFrequency: 'monthly', priority: 0.8, show: SHOW_OWNER },
   { path: '/realtor', changeFrequency: 'weekly', priority: 0.8, show: SHOW_REALTOR },
-  { path: '/investment', changeFrequency: 'weekly', priority: 0.8, show: SHOW_INVESTMENT },
+  { path: '/marketplace', changeFrequency: 'weekly', priority: 0.8, show: SHOW_INVESTMENT },
   { path: '/schedule-demo', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/about', changeFrequency: 'monthly', priority: 0.6 },
   { path: '/services/project-management', changeFrequency: 'monthly', priority: 0.6 },

@@ -241,9 +241,9 @@ export const LEAD_TOPICS = {
   },
   investment: {
     kind: 'demo',
-    interest: 'Lodgely Investment',
-    eyebrow: 'Lodgely Investment',
-    title: 'Book an Investment demo',
+    interest: 'Lodgely Marketplace',
+    eyebrow: 'Lodgely Marketplace',
+    title: 'Book a Marketplace demo',
     subtitle: 'See how investors discover, reserve and track real estate opportunities.',
     color: '#9333EA',
     Icon: TrendingUp,

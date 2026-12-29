@@ -54,10 +54,10 @@ const ProductsList = [
   },
   {
     id: 'investment',
-    title: 'Investment',
+    title: 'Marketplace',
     description: 'Track portfolio returns and evaluate new deals.',
     Icon: TrendingUp,
-    link: '/investment',
+    link: '/marketplace',
     logo: '/logos/lodgely_invest.png',
     color: '#9333EA',
   },
@@ -156,8 +156,8 @@ const APPS_CONFIG: Record<string, AppInfo> = {
   },
   investment: {
     id: 'investment',
-    name: 'Investment',
-    title: 'Investment',
+    name: 'Marketplace',
+    title: 'Marketplace',
     logo: '/logos/lodgely_invest.png',
     color: '#9333EA',
   },
@@ -270,7 +270,7 @@ export const Navbar = ({ activeAppId }: NavbarProps) => {
     if (pathname.startsWith('/facility')) return 'facility';
     if (pathname.startsWith('/developer')) return 'developer';
     if (pathname.startsWith('/realtor')) return 'realtor';
-    if (pathname.startsWith('/investment')) return 'investment';
+    if (pathname.startsWith('/marketplace') || pathname.startsWith('/investment')) return 'investment';
     if (pathname.startsWith('/resident')) return 'resident';
     if (pathname.startsWith('/owner')) return 'owner';
     return undefined;

@@ -44,7 +44,7 @@ const operatorApps = [
   { id: 'developer', label: 'Developer', href: '/developer' },
   { id: 'facility', label: 'Facility', href: '/facility' },
   { id: 'realtor', label: 'Realtor', href: '/realtor' },
-  { id: 'investment', label: 'Investment', href: '/investment' },
+  { id: 'investment', label: 'Marketplace', href: '/marketplace' },
 ].filter((l) => isProductVisible(l.id));
 
 const stakeholderApps = [

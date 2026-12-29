@@ -11,13 +11,13 @@ const icon = (path: React.ReactNode) => (
   </svg>
 );
 
-// investment-web's own "/" root (FeedView) is a real, working public
+// marketplace-web's own "/" root (FeedView) is a real, working public
 // social/browsing feed — a separate workstream, left untouched here. This
 // page is the net-new marketing presence for the product line; there is no
 // existing marketing copy to migrate, so the feature teasers are anchored on
-// investment-web's actual purpose (a public feed of listings/channels plus a
+// marketplace-web's actual purpose (a public feed of listings/channels plus a
 // personal portfolio behind login) and the homepage's own investment blurb.
-export default function InvestmentMarketingPage() {
+export default function MarketplaceMarketingPage() {
   // Not publicly ready yet — hidden from nav/cards/footer/search (see
   // app/lib/productFlags.ts) and 404'd here too, so visiting the URL
   // directly doesn't surface it either. Nothing above is deleted; flip

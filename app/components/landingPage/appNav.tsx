@@ -70,7 +70,7 @@ export const APP_NAV: Record<string, AppNavLink[]> = {
     { label: 'Book a demo', href: '/schedule-demo?topic=realtor' },
   ],
   investment: [
-    { label: 'Features', href: '/investment#features' },
+    { label: 'Features', href: '/marketplace#features' },
     { label: 'Book a demo', href: '/schedule-demo?topic=investment' },
   ],
 };

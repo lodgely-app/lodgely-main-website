@@ -55,7 +55,7 @@ const STAGES = [
   {
     id: 'investment',
     stage: 'Invest',
-    name: 'Lodgely Investment',
+    name: 'Lodgely Marketplace',
     text: 'Track portfolio returns and evaluate new deals.',
     logo: '/logos/lodgely_invest.png',
     color: '#9333EA',
